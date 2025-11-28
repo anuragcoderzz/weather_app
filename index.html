@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App by Anurag</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div id="particles-js"></div>
+    
+    <div class="container">
+        <div class="header">
+            <h1>Weather App <span style="font-size:18px;">by Anurag</span></h1>
+            <button id="themeToggle"><i class="fas fa-moon"></i></button>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Search any city in the world..." autocomplete="off">
+            <button onclick="getWeather()"><i class="fas fa-search"></i></button>
+        </div>
+
+        <div class="weather-card" id="weatherCard">
+            <div class="location">
+                <h2 id="cityName">Delhi, India</h2>
+                <p id="date"></p>
+            </div>
+            <div class="weather-main">
+                <img id="weatherIcon" src="" alt="">
+                <div class="temp" id="temperature">25°C</div>
+                <p id="description">Clear Sky</p>
+            </div>
+            <div class="weather-details">
+                <div class="detail"><i class="fas fa-tint"></i> <span id="humidity">60%</span></div>
+                <div class="detail"><i class="fas fa-wind"></i> <span id="wind">12 km/h</span></div>
+                <div class="detail"><i class="fas fa-thermometer-half"></i> <span id="feelsLike">27°C</span></div>
+            </div>
+        </div>
+
+        <div class="forecast" id="forecast"></div>
+
+        <footer class="footer">
+            Made with <span style="color:#ff3040; font-size:28px;">❤️</span> by Anurag
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
